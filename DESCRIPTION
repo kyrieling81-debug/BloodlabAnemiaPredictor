@@ -1,0 +1,27 @@
+Package: BloodlabAnemiaPredictor
+Type: Package
+Title: Prediction of Anemia Subtypes Using Routine Blood Parameters
+Version: 0.2.1
+Authors@R: person("Kyrie", "Ling", email = "lingqisheng@stu.ouc.edu.cn", role = c("aut", "cre"))
+Description: 
+    BloodlabAnemiaPredictor provides pre-trained machine learning models,
+    including LASSO logistic regression and gradient boosting (XGBoost),
+    for pairwise discrimination of anemia subtypes (normal control, iron
+    deficiency anemia, alpha-thalassemia, and beta-thalassemia) using routine
+    complete blood count parameters. The package enables probability-based
+    prediction and binary classification with optimized, data-driven cutoffs,
+    and is designed for reproducible clinical research and decision support.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports:
+    glmnet,
+    pROC,
+    stats,
+    utils,
+    parsnip,
+    xgboost,
+    dplyr,
+    tibble
+RoxygenNote: 7.3.3
